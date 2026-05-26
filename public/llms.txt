@@ -1,0 +1,28 @@
+# CERTUS PROJEKT d.o.o.
+
+> CERTUS PROJEKT d.o.o. je tvrtka za strojarski inženjering i energetsko certificiranje sa sjedištem u Požegi, Hrvatska. Pružamo usluge izrade energetskih certifikata, strojarskih projekata grijanja, hlađenja, ventilacije, plinskih instalacija, vodovoda i kanalizacije te toplinske zaštite zgrada.
+
+## Osnovni podaci
+
+- Naziv: CERTUS PROJEKT d.o.o.
+- Djelatnost: Strojarski inženjering / Energetsko certificiranje
+- Adresa: Svetog Roka 54, 34000 Požega, Hrvatska
+- Telefon: +385 98 631 157
+- Email: certusprojektdoo@gmail.com
+- Radno vrijeme: Ponedjeljak–Petak 08:00–16:00, Subota–Nedjelja zatvoreno
+- Web: https://certusprojekt.hr
+
+## Usluge
+
+- Energetski certifikati: Izrada energetskih certifikata za stambene i poslovne zgrade prema važećim propisima.
+- Energetska obnova: Izrada kompletne dokumentacije za energetsku obnovu zgrada — od analize do projekta.
+- Strojarski projekti grijanja: Projektiranje sustava grijanja prilagođenih potrebama i energetskoj učinkovitosti objekta.
+- Strojarski projekti hlađenja: Projektiranje suvremenih sustava hlađenja za optimalan komfor i uštedu energije.
+- Ventilacija: Projekti ventilacijskih sustava za kvalitetu zraka u stambenim i poslovnim prostorima.
+- Plinske instalacije: Projektiranje plinskih instalacija u skladu s tehničkim propisima i sigurnosnim standardima.
+- Vodovod i kanalizacija: Projekti vodovodnih i kanalizacijskih sustava za stambene i poslovne objekte.
+- Toplinska zaštita: Projekti racionalne uporabe energije i toplinske zaštite zgrada prema normativima.
+
+## Detaljne informacije
+
+- [Potpuni sadržaj stranice](https://certusprojekt.hr/llms-full.txt): Sav tekstualni sadržaj web stranice u formatu pogodnom za LLM modele.
