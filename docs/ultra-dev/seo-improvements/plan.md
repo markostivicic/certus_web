@@ -16,7 +16,7 @@ Spec: ./spec.md
 
 6. [x] [seo] Update app/sitemap.ts to include image metadata for the homepage entry — needs: — — verify: `npm run build`
 
-7. [config, security] Add Content-Security-Policy-Report-Only header and preconnect headers to next.config.ts — needs: — — verify: `npm run build`
+7. [x] [config, security] Add Content-Security-Policy-Report-Only header and preconnect headers to next.config.ts — needs: — — verify: `npm run build`
 
 8. [test] Final build verification and structured data validation — needs: 1,2,3,4,5,6,7 — verify: `npm run build`
 
