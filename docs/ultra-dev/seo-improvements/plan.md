@@ -10,7 +10,7 @@ Spec: ./spec.md
 
 3. [x] [frontend, seo] Refactor app/layout.tsx to import schemas from lib/schemas.ts, render with XSS-safe serialization, add hreflang and preconnect link tags, expand keywords — needs: 2 — verify: `npx tsc --noEmit`
 
-4. [frontend, seo] Audit and fix heading hierarchy across all section components (h1 in Hero only, h2 for sections via SectionHeader, h3 for subsections) — needs: — — verify: `npm run build`
+4. [x] [frontend, seo] Audit and fix heading hierarchy across all section components (h1 in Hero only, h2 for sections via SectionHeader, h3 for subsections) — needs: — — verify: `npm run build`
 
 5. [frontend, seo] Audit and update image alt text and aria-labels across all section components with descriptive Croatian text — needs: — — verify: `npm run build`
 
