@@ -12,7 +12,7 @@ Spec: ./spec.md
 
 4. [x] [frontend, seo] Audit and fix heading hierarchy across all section components (h1 in Hero only, h2 for sections via SectionHeader, h3 for subsections) — needs: — — verify: `npm run build`
 
-5. [frontend, seo] Audit and update image alt text and aria-labels across all section components with descriptive Croatian text — needs: — — verify: `npm run build`
+5. [x] [frontend, seo] Audit and update image alt text and aria-labels across all section components with descriptive Croatian text — needs: — — verify: `npm run build`
 
 6. [seo] Update app/sitemap.ts to include image metadata for the homepage entry — needs: — — verify: `npm run build`
 
