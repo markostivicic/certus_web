@@ -14,7 +14,7 @@ Spec: ./spec.md
 
 5. [x] [frontend, seo] Audit and update image alt text and aria-labels across all section components with descriptive Croatian text — needs: — — verify: `npm run build`
 
-6. [seo] Update app/sitemap.ts to include image metadata for the homepage entry — needs: — — verify: `npm run build`
+6. [x] [seo] Update app/sitemap.ts to include image metadata for the homepage entry — needs: — — verify: `npm run build`
 
 7. [config, security] Add Content-Security-Policy-Report-Only header and preconnect headers to next.config.ts — needs: — — verify: `npm run build`
 
