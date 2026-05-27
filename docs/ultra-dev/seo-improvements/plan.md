@@ -6,7 +6,7 @@ Spec: ./spec.md
 
 1. [x] [config] Install schema-dts@2.0.0 as devDependency — needs: — — verify: `npx tsc --noEmit`
 
-2. [backend, seo] Create lib/schemas.ts with typed ProfessionalService, FAQPage, BreadcrumbList, WebSite, and Service schemas — needs: 1 — verify: `npx tsc --noEmit`
+2. [x] [backend, seo] Create lib/schemas.ts with typed ProfessionalService, FAQPage, BreadcrumbList, WebSite, and Service schemas — needs: 1 — verify: `npx tsc --noEmit`
 
 3. [frontend, seo] Refactor app/layout.tsx to import schemas from lib/schemas.ts, render with XSS-safe serialization, add hreflang and preconnect link tags, expand keywords — needs: 2 — verify: `npx tsc --noEmit`
 
