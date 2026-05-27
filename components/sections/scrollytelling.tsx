@@ -262,7 +262,7 @@ function CertificateCard({ className }: { className?: string }) {
           </svg>
         </div>
         <div>
-          <h4 className="font-semibold text-foreground text-sm">Energetski certifikat</h4>
+          <h3 className="font-semibold text-foreground text-sm">Energetski certifikat</h3>
           <p className="text-xs text-muted-foreground mt-0.5">Službeni dokument prema zakonskoj regulativi</p>
         </div>
       </div>
