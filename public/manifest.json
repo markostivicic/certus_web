@@ -1,0 +1,18 @@
+{
+  "name": "CERTUS PROJEKT d.o.o.",
+  "short_name": "CERTUS PROJEKT",
+  "description": "Energetski certifikati i strojarski projekti u Požegi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8faf5",
+  "theme_color": "#0d1f12",
+  "lang": "hr",
+  "icons": [
+    {
+      "src": "/images/certus_favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
